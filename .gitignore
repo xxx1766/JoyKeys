@@ -1,0 +1,5 @@
+.build/
+*.app
+*.dmg
+.dmg-staging
+.DS_Store.claude-flow/
